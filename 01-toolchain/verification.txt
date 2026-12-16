@@ -1,0 +1,15 @@
+1. export CROSS_COMPILE=aarch64-linux-gnu-
+
+2. make clean
+
+3. make
+
+4. file hello libmessage.so
+
+5. ${CROSS_COMPILE}readelf -d hello
+
+6. ${CROSS_COMPILE}readelf -Ws hello
+
+7. ${CROSS_COMPILE}readelf -Ws libmessage.so
+
+8. ${CROSS_COMPILE}readelf -d libmessage.so
