@@ -1,0 +1,33 @@
+===== HW02 QEMU U-BOOT REPORT =====
+
+U-Boot version:
+v2024.10
+
+Target configuration:
+CONFIG_ARM64=y
+CONFIG_DEFAULT_DEVICE_TREE="qemu-arm64"
+
+Cross compiler:
+aarch64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+
+QEMU version:
+QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.4)
+
+Generated files:
+evidence/u-boot:     ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), statically linked, with debug_info, not stripped
+evidence/u-boot.bin: data
+
+SHA256 checksums:
+c05fc8f5b5501ffc256747f3ef620d07e56af8db42d939edee3747e7baf3140e  evidence/u-boot
+705a0146bf6d03d6464c4395520cb5ef9d76845fe0b41178ad8eca946a7ccdd0  evidence/u-boot.bin
+
+Virtual SD information:
+image: virtual-sd.img
+file format: raw
+virtual size: 64 MiB (67108864 bytes)
+disk size: 1.01 MiB
+Child node '/file':
+    filename: virtual-sd.img
+    protocol type: file
+    file length: 64 MiB (67108864 bytes)
+    disk size: 1.01 MiB
